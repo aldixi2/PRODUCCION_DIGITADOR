@@ -209,13 +209,18 @@
       "anio": 2026,
       "mes": 11,
       "file": "dig_2026_11.json"
+    },
+    {
+      "anio": 2026,
+      "mes": 12,
+      "file": "dig_2026_12.json"
     }
   ],
   "ultimo": {
     "anio": 2026,
-    "mes": 11,
-    "file": "dig_2026_11.json"
+    "mes": 12,
+    "file": "dig_2026_12.json"
   },
-  "generado": "2026-11-26 10:28:58",
+  "generado": "2026-12-01 17:00:15",
   "origen": "C:\\Users\\USUARIO\\Desktop\\BASE DE DATOS\\Escritorio\\USPP\\BASE DE DATOS 2"
 }
